@@ -1,0 +1,110 @@
+{
+  "Logistic Regression": {
+    "Accuracy": 0.85,
+    "AUC": 0.9205,
+    "Precision": 0.8276,
+    "Recall": 0.8571,
+    "F1": 0.8421,
+    "MCC": 0.6997,
+    "Confusion_Matrix": [
+      [
+        54,
+        10
+      ],
+      [
+        8,
+        48
+      ]
+    ]
+  },
+  "Decision Tree": {
+    "Accuracy": 0.8,
+    "AUC": 0.798,
+    "Precision": 0.7963,
+    "Recall": 0.7679,
+    "F1": 0.7818,
+    "MCC": 0.5977,
+    "Confusion_Matrix": [
+      [
+        53,
+        11
+      ],
+      [
+        13,
+        43
+      ]
+    ]
+  },
+  "KNN": {
+    "Accuracy": 0.8,
+    "AUC": 0.8737,
+    "Precision": 0.7759,
+    "Recall": 0.8036,
+    "F1": 0.7895,
+    "MCC": 0.5994,
+    "Confusion_Matrix": [
+      [
+        51,
+        13
+      ],
+      [
+        11,
+        45
+      ]
+    ]
+  },
+  "Naive Bayes": {
+    "Accuracy": 0.8,
+    "AUC": 0.8797,
+    "Precision": 0.7759,
+    "Recall": 0.8036,
+    "F1": 0.7895,
+    "MCC": 0.5994,
+    "Confusion_Matrix": [
+      [
+        51,
+        13
+      ],
+      [
+        11,
+        45
+      ]
+    ]
+  },
+  "Random Forest": {
+    "Accuracy": 0.8417,
+    "AUC": 0.9046,
+    "Precision": 0.8246,
+    "Recall": 0.8393,
+    "F1": 0.8319,
+    "MCC": 0.6824,
+    "Confusion_Matrix": [
+      [
+        54,
+        10
+      ],
+      [
+        9,
+        47
+      ]
+    ]
+  },
+  "XGBoost": {
+    "Accuracy": 0.8333,
+    "AUC": 0.8909,
+    "Precision": 0.8214,
+    "Recall": 0.8214,
+    "F1": 0.8214,
+    "MCC": 0.6652,
+    "Confusion_Matrix": [
+      [
+        54,
+        10
+      ],
+      [
+        10,
+        46
+      ]
+    ]
+  }
+}
